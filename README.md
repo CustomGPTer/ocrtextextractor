@@ -12,10 +12,26 @@
 
 OCR Text Extractor turns photos, camera scans, screenshots and PDFs into editable, searchable text, entirely on your phone. It reads 17 languages, straightens pages, and exports to text, Word, Markdown, HTML, CSV or PDF, with an encrypted library. No internet permission, no adverts and no account.
 
-- Reads text on your phone with Tesseract, including right-to-left scripts
-- Straightens skewed photos before reading them
-- No internet permission, so nothing you scan leaves your phone
-- No accounts, no adverts, no tracking
+### Reading text
+
+- **17 languages:** Including English, French, German, Spanish, Arabic, Hindi, Chinese, Japanese, Korean, Russian and Ukrainian. Use up to four at once.
+- **Document scanner:** Line up the page in the camera, or set the four corners yourself, and it is straightened for you.
+- **Clean-up:** Automatic enhancement, deskew, black and white, and rotation.
+- **PDFs too:** Uses the text already in a PDF where there is some, and reads the rest.
+
+### Checking and exporting
+
+- **Review the words:** See each recognised word on the page and fix the ones that are wrong.
+- **Tables:** Table cells are kept, and export to CSV in reading order.
+- **Many formats:** Plain text, Word (.docx), Markdown, HTML, CSV and PDF.
+- **Copy and share:** Copy to the clipboard or share the text with any app.
+
+### Your documents
+
+- **Encrypted library:** Every document is stored encrypted on your phone.
+- **Search:** Find documents by their text, name, folder or tag.
+- **Lock at launch:** Optionally ask for your phone's unlock before the app opens.
+- **Batches:** Import many files at once, in batches that pick up where they left off.
 
 ## Download the OCR Text Extractor APK
 
